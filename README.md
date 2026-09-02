@@ -1,4 +1,4 @@
-# Python Practice Lab
+# Python Practice Lab by qaswar
 
 This repository contains basic Python practice files including:
 
